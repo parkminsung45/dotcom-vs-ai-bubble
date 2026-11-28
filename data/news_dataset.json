@@ -1,0 +1,706 @@
+{
+  "dotcom_bubble_articles": [
+    {
+      "id": "DOT_001",
+      "date": "1997-06-12",
+      "category": "Tech_IPO_Surge",
+      "headline": "Internet stocks soar as investors rush to fund online startups",
+      "body": "Shares of newly listed internet companies surged more than 80 percent on their first day of trading Thursday, as Wall Street investors scrambled to get a piece of the booming online economy. Analysts say demand for internet IPOs has never been higher, with dozens of companies planning to go public before year-end."
+    },
+    {
+      "id": "DOT_002",
+      "date": "1997-09-04",
+      "category": "Tech_IPO_Surge",
+      "headline": "Amazon.com shares triple since IPO, defying profit concerns",
+      "body": "Amazon.com stock has tripled in value since its initial public offering just months ago, even as the online bookseller continues to report losses. Investors appear willing to overlook short-term profitability in exchange for what they see as extraordinary long-term growth potential in e-commerce."
+    },
+    {
+      "id": "DOT_003",
+      "date": "1998-01-20",
+      "category": "Tech_IPO_Surge",
+      "headline": "Tech sector leads market rally; Nasdaq crosses 1,800 for first time",
+      "body": "The Nasdaq Composite Index crossed the 1,800 mark for the first time Monday, driven by a wave of buying in internet and technology stocks. Market observers say institutional investors are pouring billions of dollars into the sector, convinced that the internet revolution will create enormous wealth."
+    },
+    {
+      "id": "DOT_004",
+      "date": "1998-04-15",
+      "category": "Tech_IPO_Surge",
+      "headline": "Venture capital funding for dot-com startups hits record $10 billion",
+      "body": "Venture capital firms invested a record ten billion dollars in internet startups during the first quarter of 1998, more than double the figure from a year ago. Silicon Valley has become a magnet for young engineers and entrepreneurs who believe the web will transform every industry from retail to banking."
+    },
+    {
+      "id": "DOT_005",
+      "date": "1998-08-22",
+      "category": "Tech_IPO_Surge",
+      "headline": "eBay IPO raises $63 million as online auction frenzy captivates investors",
+      "body": "Online auction site eBay raised sixty-three million dollars in its initial public offering Friday, with shares jumping nearly 170 percent by the close of trading. The listing underscores investor appetite for business models that harness the power of the internet to connect buyers and sellers globally."
+    },
+    {
+      "id": "DOT_006",
+      "date": "1999-01-08",
+      "category": "Tech_IPO_Surge",
+      "headline": "Nasdaq surges past 2,500 as internet boom accelerates into new year",
+      "body": "The Nasdaq Composite closed above 2,500 points for the first time on Friday, capping a record-breaking year for technology stocks. Analysts predict the index could reach 3,000 by mid-year if the pace of internet adoption continues to exceed expectations."
+    },
+    {
+      "id": "DOT_007",
+      "date": "1999-06-30",
+      "category": "Tech_IPO_Surge",
+      "headline": "Dot-com IPOs average first-day gains of 130 percent in second quarter",
+      "body": "Internet company initial public offerings generated average first-day gains of 130 percent during the second quarter of 1999, according to data compiled by Renaissance Capital. The extraordinary returns are drawing retail investors into the market in record numbers, many opening online brokerage accounts for the first time."
+    },
+    {
+      "id": "DOT_008",
+      "date": "1999-10-14",
+      "category": "Tech_IPO_Surge",
+      "headline": "Qualcomm stock up 2,000 percent this year, setting pace for tech rally",
+      "body": "Shares of Qualcomm have risen more than 2,000 percent since January, making it the best-performing stock in the S&P 500 and a symbol of the extraordinary gains available in the technology sector. The company's wireless technology patents are seen as central to the coming mobile internet revolution."
+    },
+    {
+      "id": "DOT_009",
+      "date": "2000-01-11",
+      "category": "Tech_IPO_Surge",
+      "headline": "AOL and Time Warner announce $350 billion merger, largest in history",
+      "body": "America Online and Time Warner announced Monday they would merge in a deal valued at 350 billion dollars, creating a media and internet giant that executives say will dominate the coming digital age. AOL chief executive Steve Case called it a transformative moment in history, arguing that internet companies and traditional media must combine to survive."
+    },
+    {
+      "id": "DOT_010",
+      "date": "2000-03-06",
+      "category": "Tech_IPO_Surge",
+      "headline": "Nasdaq hits record 5,048 as euphoria overtakes technology market",
+      "body": "The Nasdaq Composite Index hit an all-time high of 5,048 points on Monday, capping a decade-long run that has turned millions of ordinary Americans into stock market investors. Trading volume reached record levels as retail investors poured their retirement savings into internet and technology stocks."
+    },
+    {
+      "id": "DOT_011",
+      "date": "1997-11-05",
+      "category": "Bubble_Warning",
+      "headline": "Economist warns internet stock valuations defy all logic",
+      "body": "A prominent economist warned Wednesday that valuations of internet stocks have become completely disconnected from any reasonable measure of fundamental value. Price-to-earnings ratios of 300 to 400 times earnings are not sustainable, he argued, and investors are setting themselves up for a painful correction."
+    },
+    {
+      "id": "DOT_012",
+      "date": "1998-03-17",
+      "category": "Bubble_Warning",
+      "headline": "Fed Chairman Greenspan raises concern over irrational exuberance in markets",
+      "body": "Federal Reserve Chairman Alan Greenspan reiterated his concern about irrational exuberance in asset markets, telling lawmakers that stock prices in the technology sector appear to have decoupled from economic fundamentals. However, he stopped short of calling for higher interest rates, saying the Fed must balance growth and stability."
+    },
+    {
+      "id": "DOT_013",
+      "date": "1998-07-09",
+      "category": "Bubble_Warning",
+      "headline": "Short sellers face losses but refuse to abandon bets against dot-coms",
+      "body": "Hedge fund managers who have been betting against high-flying internet stocks are sitting on heavy losses but insist the companies are massively overvalued. Most dot-com firms are burning through cash at alarming rates and have no credible path to profitability, one analyst said, yet the market continues to reward them with ever-higher prices."
+    },
+    {
+      "id": "DOT_014",
+      "date": "1999-02-25",
+      "category": "Bubble_Warning",
+      "headline": "Warren Buffett skips technology stocks, says he cannot value what he does not understand",
+      "body": "Berkshire Hathaway chairman Warren Buffett told shareholders Saturday that he has deliberately avoided investing in internet and technology companies because he cannot determine their intrinsic value. While acknowledging that some may become transformative businesses, Buffett said paying hundreds of times earnings for unprofitable companies violates every principle of sound investing."
+    },
+    {
+      "id": "DOT_015",
+      "date": "1999-05-03",
+      "category": "Bubble_Warning",
+      "headline": "Pets.com raises $82 million in IPO despite selling products below cost",
+      "body": "Online pet supplies retailer Pets.com raised 82 million dollars in its IPO despite selling products at prices below what it pays for them, a business model that critics say is mathematically impossible to sustain. Several analysts refused to rate the stock, citing fundamental concerns about the company's path to profitability."
+    },
+    {
+      "id": "DOT_016",
+      "date": "1999-08-18",
+      "category": "Bubble_Warning",
+      "headline": "Bank of International Settlements warns speculative bubble forming in equities",
+      "body": "The Bank of International Settlements issued a warning Tuesday that a speculative bubble may be forming in global equity markets, particularly in technology stocks in the United States. The Swiss-based institution said the combination of easy monetary policy and excessive investor optimism has created conditions similar to previous market manias."
+    },
+    {
+      "id": "DOT_017",
+      "date": "1999-11-22",
+      "category": "Bubble_Warning",
+      "headline": "Goldman Sachs strategist warns clients: sell internet stocks before collapse",
+      "body": "A senior Goldman Sachs equity strategist sent a private note to clients Monday warning that internet stock valuations are unsustainable and advising them to reduce exposure before an inevitable correction. The strategist, who requested anonymity, said price-to-sales ratios of 50 or more cannot be justified by any realistic growth projection."
+    },
+    {
+      "id": "DOT_018",
+      "date": "2000-01-28",
+      "category": "Bubble_Warning",
+      "headline": "Yale economist Shiller publishes book predicting stock market crash",
+      "body": "Yale University economist Robert Shiller published a book Friday arguing that the American stock market is in the grip of irrational exuberance and heading for a significant decline. Shiller's cyclically adjusted price-to-earnings ratio shows stocks trading at levels seen only once before in history, just before the 1929 crash."
+    },
+    {
+      "id": "DOT_019",
+      "date": "2000-02-14",
+      "category": "Bubble_Warning",
+      "headline": "Business Week cover story asks: When will the internet bubble burst?",
+      "body": "Business Week magazine this week features a cover story questioning how long the internet stock boom can continue, noting that the combined market capitalization of dot-com companies now exceeds the entire GDP of Germany. Numerous experts quoted in the article say a correction of 30 to 50 percent is likely within 12 months."
+    },
+    {
+      "id": "DOT_020",
+      "date": "2000-03-13",
+      "category": "Bubble_Warning",
+      "headline": "Barron's analysis: Most major dot-com companies will run out of cash within a year",
+      "body": "A detailed financial analysis published in Barron's on Sunday found that the majority of publicly traded internet companies are burning through cash at rates that will exhaust their reserves within 12 months. Without access to additional capital markets funding, many of these companies face closure, the article concluded."
+    },
+    {
+      "id": "DOT_021",
+      "date": "1997-07-18",
+      "category": "Euphoric_Outlook",
+      "headline": "Wired magazine: The internet will make the business cycle obsolete",
+      "body": "Technology magazine Wired argued in its latest cover story that the internet economy operates by fundamentally different rules than the old industrial economy, making traditional recession cycles a thing of the past. Network effects mean that value grows exponentially, not linearly, creating a new paradigm that old valuation methods simply cannot capture."
+    },
+    {
+      "id": "DOT_022",
+      "date": "1997-12-01",
+      "category": "Euphoric_Outlook",
+      "headline": "Dow Jones and Nasdaq to keep rising for decade, strategist predicts",
+      "body": "A leading Wall Street strategist predicted Monday that both the Dow Jones Industrial Average and Nasdaq Composite would continue rising for at least another decade, driven by the productivity miracle of the internet age. The combination of technological innovation and globalization has created conditions for sustained growth that previous generations never experienced."
+    },
+    {
+      "id": "DOT_023",
+      "date": "1998-05-20",
+      "category": "Euphoric_Outlook",
+      "headline": "CEO of major investment bank: internet companies are not overvalued, they are undervalued",
+      "body": "The chief executive of a leading investment bank told investors Tuesday that internet companies are not overvalued but rather undervalued by metrics that fail to account for their transformative potential. Comparing Amazon to a bookstore or Yahoo to a newspaper company is like comparing an airplane to a horse and buggy, he said."
+    },
+    {
+      "id": "DOT_024",
+      "date": "1998-10-09",
+      "category": "Euphoric_Outlook",
+      "headline": "Internet will add 1 trillion dollars to US GDP within five years, study finds",
+      "body": "A research report commissioned by a leading technology industry group estimated Friday that the internet economy will contribute more than one trillion dollars to United States gross domestic product within five years. The study predicted that online commerce, digital communication and e-government would transform productivity across every sector of the economy."
+    },
+    {
+      "id": "DOT_025",
+      "date": "1999-03-15",
+      "category": "Euphoric_Outlook",
+      "headline": "Day traders quit jobs to invest full-time as stock gains seem limitless",
+      "body": "Thousands of Americans have quit their jobs in recent months to become full-time day traders, convinced that the stock market rally in technology stocks will continue indefinitely. Many are trading using borrowed money and leveraged accounts, generating returns that dwarf ordinary salaries, at least for now."
+    },
+    {
+      "id": "DOT_026",
+      "date": "1999-07-04",
+      "category": "Euphoric_Outlook",
+      "headline": "Internet companies creating millionaires faster than any time in history",
+      "body": "The technology boom is creating new millionaires at a pace never before seen in American economic history, with thousands of stock option holders at major internet companies seeing their paper wealth soar past seven figures. Silicon Valley real estate prices have doubled in two years as newly wealthy tech workers compete for homes."
+    },
+    {
+      "id": "DOT_027",
+      "date": "1999-09-27",
+      "category": "Euphoric_Outlook",
+      "headline": "Nasdaq 10,000 by 2005 is realistic forecast, analyst says",
+      "body": "A technology analyst at a major brokerage firm predicted Monday that the Nasdaq Composite could reach 10,000 points by 2005, a forecast that would have seemed absurd five years ago but now draws little skepticism on Wall Street. The analyst cited continued internet penetration, falling hardware costs and expanding global markets as drivers."
+    },
+    {
+      "id": "DOT_028",
+      "date": "1999-12-20",
+      "category": "Euphoric_Outlook",
+      "headline": "Time magazine names Jeff Bezos person of the year, symbolizing internet age",
+      "body": "Time magazine named Amazon founder Jeff Bezos as its Person of the Year for 1999, declaring that he represents the dawn of a new era in which the internet rewrites the rules of business. The editors wrote that Bezos and a generation of digital entrepreneurs have created more wealth in less time than any group in human history."
+    },
+    {
+      "id": "DOT_029",
+      "date": "2000-01-25",
+      "category": "Euphoric_Outlook",
+      "headline": "Super Bowl ads dominated by dot-com companies spending millions for 30 seconds",
+      "body": "Seventeen dot-com companies purchased advertising during this year's Super Bowl broadcast, spending between one and two million dollars for each 30-second spot. Industry observers say the unprecedented spending reflects the confidence internet companies and their venture capital backers have in the long-term future of the online economy."
+    },
+    {
+      "id": "DOT_030",
+      "date": "2000-02-29",
+      "category": "Euphoric_Outlook",
+      "headline": "Internet stocks are a one-way bet for a new generation of investors",
+      "body": "Financial advisers say a growing number of younger investors view technology and internet stocks as a guaranteed path to wealth, refusing to diversify into bonds or slower-growing industries. These investors grew up in the 1990s bull market and have never experienced a sustained bear market, creating a generation that views stock market declines as temporary buying opportunities."
+    },
+    {
+      "id": "DOT_031",
+      "date": "1997-10-28",
+      "category": "Volatility_Correction",
+      "headline": "Asian financial crisis sends Nasdaq down 7 percent in single session",
+      "body": "The Nasdaq Composite fell more than seven percent on Monday as the Asian financial crisis triggered a global sell-off in equities. Internet stocks, which had been the market's biggest winners, suffered some of the steepest declines, though analysts said the sell-off was likely temporary given the strong fundamentals of the US technology sector."
+    },
+    {
+      "id": "DOT_032",
+      "date": "1998-08-31",
+      "category": "Volatility_Correction",
+      "headline": "Russia debt default causes Nasdaq to fall 20 percent from peak",
+      "body": "Technology stocks suffered their worst month of the decade in August as Russia defaulted on its sovereign debt, spreading panic to global financial markets. The Nasdaq fell 20 percent from its July peak, wiping out months of gains. However, the Federal Reserve signaled it was prepared to cut interest rates to support the economy, calming some investor fears."
+    },
+    {
+      "id": "DOT_033",
+      "date": "1999-04-14",
+      "category": "Volatility_Correction",
+      "headline": "Dot-com stocks lose 10 percent in one week as profit-taking hits sector",
+      "body": "Internet stocks lost an average of ten percent of their value this week as investors sold positions to lock in gains following months of relentless appreciation. Analysts say the pullback is healthy and does not signal a change in the fundamental uptrend in technology stocks, which remain the most exciting investment opportunity in a generation."
+    },
+    {
+      "id": "DOT_034",
+      "date": "1999-08-05",
+      "category": "Volatility_Correction",
+      "headline": "Fed raises rates a quarter point, sparking brief tech sell-off",
+      "body": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point Thursday, citing concern about potential inflationary pressures from rapid economic growth. Technology stocks sold off immediately, with the Nasdaq dropping two percent before recovering half its losses. Investors seem confident the rate cycle will be brief and shallow."
+    },
+    {
+      "id": "DOT_035",
+      "date": "1999-10-20",
+      "category": "Volatility_Correction",
+      "headline": "Internet stocks swing wildly as day traders dominate volume",
+      "body": "Shares of several major internet companies swung by 20 percent or more within a single trading session Wednesday, reflecting the outsized role that day traders now play in technology stock markets. Analysts say the extreme volatility is a consequence of thin institutional ownership combined with high retail trading volumes driven by speculative momentum."
+    },
+    {
+      "id": "DOT_036",
+      "date": "2000-01-03",
+      "category": "Volatility_Correction",
+      "headline": "Y2K fears pass without incident, markets begin new year cautiously",
+      "body": "Financial markets reopened smoothly on Monday after the year 2000 transition passed without the widespread technology failures that some had feared. While investors were relieved, market strategists said the event had temporarily distracted attention from the underlying question of whether technology stock valuations could be justified by future earnings growth."
+    },
+    {
+      "id": "DOT_037",
+      "date": "2000-03-14",
+      "category": "Volatility_Correction",
+      "headline": "Nasdaq drops 4 percent as Microsoft antitrust ruling rattles tech investors",
+      "body": "Technology stocks tumbled Tuesday after a federal judge ruled that Microsoft had violated antitrust laws, raising fears that the government might pursue aggressive action against other dominant technology companies. The Nasdaq fell four percent, with Microsoft, Intel and other large-cap tech stocks leading the decline."
+    },
+    {
+      "id": "DOT_038",
+      "date": "2000-04-03",
+      "category": "Volatility_Correction",
+      "headline": "Nasdaq falls 350 points in single day, largest point loss in history",
+      "body": "The Nasdaq Composite suffered its largest single-day point decline ever on Monday, falling 350 points as investors rushed to sell technology stocks following weeks of deteriorating market breadth. The index is now down more than 30 percent from its March record high, putting it in bear market territory by conventional measures."
+    },
+    {
+      "id": "DOT_039",
+      "date": "2000-05-23",
+      "category": "Volatility_Correction",
+      "headline": "Half of all dot-com companies now trading below their IPO price",
+      "body": "More than half of the internet companies that went public in the past two years are now trading below their initial public offering price, according to a new study. For the first time since the internet boom began, investors are beginning to ask hard questions about business models that generate enormous revenue growth but no profits."
+    },
+    {
+      "id": "DOT_040",
+      "date": "2000-07-12",
+      "category": "Volatility_Correction",
+      "headline": "Silicon Valley layoffs mount as venture capital dries up for startups",
+      "body": "Technology companies across Silicon Valley announced thousands of layoffs this week as venture capital firms stopped funding startups that cannot demonstrate a clear path to profitability. The mood has shifted dramatically from 12 months ago, when any business idea connected to the internet could raise millions of dollars in hours."
+    },
+    {
+      "id": "DOT_041",
+      "date": "1997-03-25",
+      "category": "Policy_Macro",
+      "headline": "Fed raises rates to cool economy but technology sector shrugs off warning",
+      "body": "The Federal Reserve raised interest rates by a quarter point Tuesday in a move aimed at preventing the economy from overheating, but technology stocks largely ignored the signal, continuing their upward march. Analysts said internet companies, which are valued on long-term growth rather than current earnings, are relatively insensitive to near-term rate changes."
+    },
+    {
+      "id": "DOT_042",
+      "date": "1997-08-14",
+      "category": "Policy_Macro",
+      "headline": "Strong GDP growth at 4.5 percent fuels optimism for stock market",
+      "body": "The Commerce Department reported Thursday that US gross domestic product grew at an annual rate of 4.5 percent in the second quarter, significantly above forecasts and providing fresh evidence of an economic expansion that shows no signs of slowing. Technology stocks rose on the news, with investors concluding that robust growth supports continued corporate investment in information technology."
+    },
+    {
+      "id": "DOT_043",
+      "date": "1998-09-30",
+      "category": "Policy_Macro",
+      "headline": "Federal Reserve cuts rates three times in two months to halt market panic",
+      "body": "The Federal Reserve cut its benchmark interest rate for the third time in two months on Wednesday, an extraordinary series of moves designed to prevent the financial turmoil spreading from Russia and the hedge fund crisis from infecting the broader US economy. Technology stocks rallied sharply on the news, with the Nasdaq gaining more than five percent."
+    },
+    {
+      "id": "DOT_044",
+      "date": "1998-12-07",
+      "category": "Policy_Macro",
+      "headline": "Budget surplus gives government room to cut taxes, tech industry hopes",
+      "body": "The Clinton administration announced the largest federal budget surplus in decades on Monday, prompting speculation that Congress might cut capital gains taxes in a move that would disproportionately benefit technology sector investors. Silicon Valley executives and venture capitalists lobbied vigorously for a reduction in the capital gains rate."
+    },
+    {
+      "id": "DOT_045",
+      "date": "1999-06-18",
+      "category": "Policy_Macro",
+      "headline": "Congress debates whether to regulate internet, most members conclude no",
+      "body": "Congressional hearings on regulating the internet ended inconclusively on Friday, with most legislators concluding that the young medium should be allowed to develop without heavy government interference. Technology industry lobbyists argued that excessive regulation would stifle innovation and harm American competitiveness in the emerging global digital economy."
+    },
+    {
+      "id": "DOT_046",
+      "date": "1999-09-14",
+      "category": "Policy_Macro",
+      "headline": "Fed signals concern about hot economy and hints at future rate increases",
+      "body": "Federal Reserve officials signaled Tuesday that they are increasingly concerned about the pace of economic growth and the potential for inflationary pressures, hinting that additional interest rate increases may be necessary. Technology stocks fell modestly on the news before recovering, as investors concluded that any tightening would be modest and temporary."
+    },
+    {
+      "id": "DOT_047",
+      "date": "1999-11-16",
+      "category": "Policy_Macro",
+      "headline": "World Trade Organization agreement opens new markets for US technology firms",
+      "body": "A landmark trade agreement reached at the World Trade Organization on Tuesday will open developing country markets to American technology companies, potentially adding billions of dollars in revenue to the sector. Silicon Valley executives praised the deal, saying it validates their long-term vision of a truly global internet economy."
+    },
+    {
+      "id": "DOT_048",
+      "date": "2000-02-02",
+      "category": "Policy_Macro",
+      "headline": "Treasury Secretary warns deficit could return if technology boom fades",
+      "body": "Treasury Secretary Lawrence Summers warned Wednesday that the federal budget surplus depends heavily on continued strong growth in the technology sector, and cautioned that any significant slowdown could quickly return the government to deficit spending. His remarks were widely interpreted as a subtle warning about the risks of an economy that has become excessively dependent on asset market performance."
+    },
+    {
+      "id": "DOT_049",
+      "date": "2000-03-21",
+      "category": "Policy_Macro",
+      "headline": "Fed raises rates to 6 percent in sixth consecutive increase since 1999",
+      "body": "The Federal Reserve raised its benchmark interest rate to six percent on Tuesday, the sixth consecutive increase since June of last year, as policymakers sought to slow an economy growing faster than its sustainable long-term pace. Technology stocks fell sharply as investors began to reconsider whether high-growth companies could maintain their momentum in a rising rate environment."
+    },
+    {
+      "id": "DOT_050",
+      "date": "2000-06-05",
+      "category": "Policy_Macro",
+      "headline": "Congress investigates dot-com accounting practices amid rising bankruptcies",
+      "body": "Congressional investigators began examining the accounting practices of internet companies on Monday, following a wave of bankruptcies that has wiped out billions of dollars of investor wealth in recent months. Several companies are suspected of using unconventional metrics such as eyeballs and page views to obscure the absence of real profits from financial statements."
+    }
+  ],
+  "semiconductor_ai_articles": [
+    {
+      "id": "SEMI_001",
+      "date": "2023-01-20",
+      "category": "Tech_AI_Surge",
+      "headline": "ChatGPT user growth fastest in consumer app history, Microsoft deepens OpenAI bet",
+      "body": "ChatGPT reached 100 million active users in just two months, the fastest growth of any consumer application in history, prompting Microsoft to announce a multi-billion dollar expansion of its partnership with OpenAI. Technology investors see the development as confirming that artificial intelligence will transform the software industry in the same way the internet did in the 1990s."
+    },
+    {
+      "id": "SEMI_002",
+      "date": "2023-05-30",
+      "category": "Tech_AI_Surge",
+      "headline": "NVIDIA market cap crosses one trillion dollars on unprecedented AI chip demand",
+      "body": "NVIDIA Corporation became only the sixth American company to reach a one trillion dollar market capitalization on Tuesday, after its shares surged following earnings results that crushed analyst forecasts. The chip maker reported revenue guidance 50 percent above consensus estimates, driven by explosive demand for its H100 graphics processing units used in artificial intelligence training."
+    },
+    {
+      "id": "SEMI_003",
+      "date": "2023-08-10",
+      "category": "Tech_AI_Surge",
+      "headline": "AI infrastructure spending boom drives semiconductor stocks to multi-year highs",
+      "body": "Shares of semiconductor equipment and chip companies hit multi-year highs this week as major technology companies announced plans to spend hundreds of billions of dollars building artificial intelligence data center infrastructure. TSMC, ASML and Applied Materials all reported order backlogs extending well into 2025, with customers paying premium prices to secure supply."
+    },
+    {
+      "id": "SEMI_004",
+      "date": "2023-11-02",
+      "category": "Tech_AI_Surge",
+      "headline": "Microsoft Azure AI services revenue surges 28 percent on ChatGPT integration",
+      "body": "Microsoft reported Thursday that its Azure cloud platform grew at its fastest pace in six quarters, driven entirely by artificial intelligence services integrated after its partnership with OpenAI. The company said demand for AI computing capacity is constrained only by the physical availability of NVIDIA GPUs, which remain in critically short supply globally."
+    },
+    {
+      "id": "SEMI_005",
+      "date": "2024-02-22",
+      "category": "Tech_AI_Surge",
+      "headline": "NVIDIA quarterly revenue doubles year on year, beating all forecasts by historic margin",
+      "body": "NVIDIA reported quarterly revenue that more than doubled compared to the same period last year, exceeding Wall Street forecasts by the largest margin in the history of the S&P 500. Chief executive Jensen Huang said demand for artificial intelligence chips has entered a new phase that the company is building manufacturing capacity to serve for years to come."
+    },
+    {
+      "id": "SEMI_006",
+      "date": "2024-05-15",
+      "category": "Tech_AI_Surge",
+      "headline": "Nasdaq surges past 17,000 as AI optimism drives broadening tech rally",
+      "body": "The Nasdaq Composite surpassed 17,000 points for the first time Wednesday, as enthusiasm for artificial intelligence investments spread beyond NVIDIA to a wider range of semiconductor, cloud computing and software companies. Analysts said the breadth of the rally suggests institutional investors are making strategic allocation decisions in favour of AI beneficiaries across the technology sector."
+    },
+    {
+      "id": "SEMI_007",
+      "date": "2024-06-18",
+      "category": "Tech_AI_Surge",
+      "headline": "NVIDIA briefly becomes world's most valuable company at three trillion dollars",
+      "body": "NVIDIA surpassed Microsoft and Apple briefly on Tuesday to become the most valuable publicly traded company in the world, with a market capitalisation exceeding three trillion dollars. The milestone was reached less than 18 months after the company crossed one trillion dollars, a pace of value creation with no precedent in stock market history."
+    },
+    {
+      "id": "SEMI_008",
+      "date": "2024-09-04",
+      "category": "Tech_AI_Surge",
+      "headline": "AI data center construction boom creates shortage of power, land and cooling capacity",
+      "body": "Technology companies are racing to build artificial intelligence data centres at a pace that is straining the availability of electricity, real estate and water needed for cooling systems. Alphabet, Amazon, Microsoft and Meta collectively plan to spend more than 200 billion dollars on infrastructure in 2024 and 2025, creating a building boom without parallel in the history of the technology industry."
+    },
+    {
+      "id": "SEMI_009",
+      "date": "2025-01-07",
+      "category": "Tech_AI_Surge",
+      "headline": "TSMC reports record quarterly profit as AI chip demand defies economic slowdown",
+      "body": "Taiwan Semiconductor Manufacturing Company reported record quarterly profit on Thursday, saying demand for advanced chips used in artificial intelligence applications remained at extraordinary levels despite a slowdown in consumer electronics. The company said its leading-edge manufacturing capacity is fully booked through the end of 2026."
+    },
+    {
+      "id": "SEMI_010",
+      "date": "2025-05-20",
+      "category": "Tech_AI_Surge",
+      "headline": "Nasdaq reaches 20,000 as AI investment cycle shows no sign of slowing",
+      "body": "The Nasdaq Composite closed above 20,000 points for the first time on Tuesday, doubling from its late 2022 lows in what analysts are calling one of the most powerful technology bull markets in history. The benchmark is being carried higher by a concentrated group of artificial intelligence beneficiaries, with NVIDIA alone contributing nearly 15 percent of the index's gains this year."
+    },
+    {
+      "id": "SEMI_011",
+      "date": "2023-07-12",
+      "category": "Bubble_Warning",
+      "headline": "Strategist warns AI hype cycle resembles dot-com mania in valuations",
+      "body": "A senior market strategist at a major investment bank warned clients Wednesday that the valuation multiples being applied to artificial intelligence beneficiary stocks bear a disturbing resemblance to those seen during the dot-com boom of 1999. NVIDIA's price-to-earnings ratio of 200 times forward earnings is pricing in a dominance of the global chip market that history suggests is extremely difficult to sustain."
+    },
+    {
+      "id": "SEMI_012",
+      "date": "2023-10-18",
+      "category": "Bubble_Warning",
+      "headline": "Goldman Sachs questions whether AI investment will ever generate adequate returns",
+      "body": "Economists at Goldman Sachs published a research note asking whether the hundreds of billions of dollars being invested in artificial intelligence infrastructure will generate returns sufficient to justify the investment. The note cited historical examples of transformative technologies that created enormous economic value without rewarding the companies that made early investments."
+    },
+    {
+      "id": "SEMI_013",
+      "date": "2024-01-15",
+      "category": "Bubble_Warning",
+      "headline": "Buffett indicator at record high signals stock market dangerously overvalued",
+      "body": "The ratio of total United States stock market capitalisation to gross domestic product, a measure popularised by Warren Buffett as his preferred valuation gauge, reached a record high in December, significantly exceeding the levels seen at the peak of the dot-com bubble in 2000. Several strategists say the indicator is now flashing the strongest overvaluation warning in its history."
+    },
+    {
+      "id": "SEMI_014",
+      "date": "2024-04-02",
+      "category": "Bubble_Warning",
+      "headline": "Short sellers target AI hardware stocks as Hindenburg-style reports circulate",
+      "body": "Short selling hedge funds have begun publishing detailed research reports questioning the sustainability of demand for artificial intelligence hardware, arguing that hyperscale cloud companies are over-ordering chips and will face a severe inventory correction within two years. The reports compare the current situation to the telecommunications equipment bubble of 1999 and 2000."
+    },
+    {
+      "id": "SEMI_015",
+      "date": "2024-07-17",
+      "category": "Bubble_Warning",
+      "headline": "Sequoia Capital publishes essay warning AI industry faces trillion-dollar revenue gap",
+      "body": "Venture capital firm Sequoia Capital published an essay Wednesday warning that the artificial intelligence industry needs to generate at least 600 billion dollars in additional annual revenue to justify the infrastructure spending being committed by major technology companies. The essay questioned whether any current AI application is large enough to close this gap within a reasonable timeframe."
+    },
+    {
+      "id": "SEMI_016",
+      "date": "2024-10-09",
+      "category": "Bubble_Warning",
+      "headline": "MIT economist: AI chip valuations assume monopoly profits that antitrust won't allow",
+      "body": "An economist at the Massachusetts Institute of Technology argued in a widely circulated paper that NVIDIA's current valuation implicitly assumes the company will maintain near-monopoly pricing power in artificial intelligence chips for at least a decade, a scenario that historical precedent and antitrust enforcement make extremely unlikely."
+    },
+    {
+      "id": "SEMI_017",
+      "date": "2025-02-10",
+      "category": "Bubble_Warning",
+      "headline": "DeepSeek shock reveals AI cost assumptions may be fundamentally wrong",
+      "body": "A Chinese artificial intelligence startup named DeepSeek released a large language model that appeared to match the performance of leading American models at a fraction of the computational cost, triggering a sell-off in semiconductor stocks and raising fundamental questions about whether the AI industry's investment thesis was based on inflated assumptions about hardware requirements."
+    },
+    {
+      "id": "SEMI_018",
+      "date": "2025-04-14",
+      "category": "Bubble_Warning",
+      "headline": "CAPE ratio for technology sector at highest level since year 2000 peak",
+      "body": "Robert Shiller's cyclically adjusted price-to-earnings ratio for the technology sector has reached its highest level since March 2000, the month the Nasdaq peaked before collapsing by nearly 80 percent. Several academic economists are warning that mean reversion in valuations is mathematically inevitable, though the timing remains impossible to predict."
+    },
+    {
+      "id": "SEMI_019",
+      "date": "2025-09-22",
+      "category": "Bubble_Warning",
+      "headline": "Ray Dalio warns AI enthusiasm mirrors historical patterns of speculative manias",
+      "body": "Bridgewater Associates founder Ray Dalio told a conference audience Monday that the current enthusiasm for artificial intelligence investments follows the same psychological pattern as every major speculative mania he has studied in 50 years of investing. He stopped short of predicting an imminent crash but said investors are systematically underestimating the risks of technological transition."
+    },
+    {
+      "id": "SEMI_020",
+      "date": "2026-01-20",
+      "category": "Bubble_Warning",
+      "headline": "IMF flags AI asset concentration risk as top-5 stocks reach 30 percent of S&P 500",
+      "body": "The International Monetary Fund warned in its latest financial stability report that the concentration of stock market gains in a handful of artificial intelligence beneficiaries represents a systemic risk to global financial markets. The top five companies by market capitalisation now account for nearly 30 percent of the S&P 500 index, a level of concentration not seen since the dot-com era."
+    },
+    {
+      "id": "SEMI_021",
+      "date": "2023-03-15",
+      "category": "Euphoric_Outlook",
+      "headline": "Sam Altman: AGI could arrive within a decade, changing everything about the economy",
+      "body": "OpenAI chief executive Sam Altman said in an interview published Wednesday that artificial general intelligence, a system capable of performing any cognitive task a human can do, could arrive within a decade. He predicted it would be the most transformative technology in human history, automating vast portions of the global economy and creating wealth at a scale impossible to comprehend today."
+    },
+    {
+      "id": "SEMI_022",
+      "date": "2023-06-20",
+      "category": "Euphoric_Outlook",
+      "headline": "Jensen Huang at Computex: We are at the iPhone moment of AI",
+      "body": "NVIDIA chief executive Jensen Huang told thousands of attendees at the Computex technology conference in Taipei that the world is experiencing the iPhone moment of artificial intelligence, a fundamental inflection point that will make computing as pervasive as electricity. He predicted that every industry will be reinvented by AI within the next five years."
+    },
+    {
+      "id": "SEMI_023",
+      "date": "2023-09-05",
+      "category": "Euphoric_Outlook",
+      "headline": "Morgan Stanley: AI could add 6.1 trillion dollars to global economy by 2030",
+      "body": "Analysts at Morgan Stanley published research estimating that artificial intelligence will add 6.1 trillion dollars to global gross domestic product by 2030, representing the largest single-source economic boost since the commercialisation of the internet. The report recommended heavy overweight positions in semiconductor and AI software companies."
+    },
+    {
+      "id": "SEMI_024",
+      "date": "2024-01-30",
+      "category": "Euphoric_Outlook",
+      "headline": "Davos consensus: AI is not hype, it is the defining technology of our generation",
+      "body": "Leaders at the World Economic Forum in Davos reached near-unanimous agreement this week that artificial intelligence represents a genuine technological transformation rather than speculative hype. Business executives and government officials from more than 50 countries described AI as the most important technology since electricity, with the potential to solve problems from climate change to disease."
+    },
+    {
+      "id": "SEMI_025",
+      "date": "2024-04-20",
+      "category": "Euphoric_Outlook",
+      "headline": "Retail investors pile into AI ETFs at record pace, democratising tech investing",
+      "body": "Exchange-traded funds focused on artificial intelligence themes attracted more than 20 billion dollars in new retail investor money during the first quarter, a record pace that reflects the broad public enthusiasm for AI as an investment theme. Financial advisers say clients who previously avoided technology stocks are now demanding AI exposure in their portfolios."
+    },
+    {
+      "id": "SEMI_026",
+      "date": "2024-08-01",
+      "category": "Euphoric_Outlook",
+      "headline": "Google DeepMind breakthrough suggests AI will solve protein folding and drug discovery",
+      "body": "Researchers at Google DeepMind published results suggesting their latest artificial intelligence model can accurately predict the structure of virtually all known proteins, a development that pharmaceutical companies say could compress the drug discovery timeline from decades to years. Investors viewed the announcement as further evidence that AI will reshape healthcare and biotechnology."
+    },
+    {
+      "id": "SEMI_027",
+      "date": "2024-11-12",
+      "category": "Euphoric_Outlook",
+      "headline": "Jensen Huang net worth crosses 100 billion dollars as NVIDIA dominates AI era",
+      "body": "NVIDIA founder and chief executive Jensen Huang became one of the ten wealthiest people on Earth this week as the company's stock continued its extraordinary rise. Financial media celebrated Huang as a visionary who positioned NVIDIA perfectly for the artificial intelligence revolution, comparing his foresight to that of Bill Gates and Steve Jobs."
+    },
+    {
+      "id": "SEMI_028",
+      "date": "2025-03-08",
+      "category": "Euphoric_Outlook",
+      "headline": "OpenAI o3 model passes PhD-level benchmarks, sparking AGI debate",
+      "body": "OpenAI released results showing its latest model performing at or above PhD level on standardised tests in mathematics, science and law, reigniting debate about whether artificial general intelligence is closer than previously thought. Technology investors reacted enthusiastically, pushing shares of AI infrastructure providers sharply higher on the belief that demand for computing power will accelerate."
+    },
+    {
+      "id": "SEMI_029",
+      "date": "2025-07-14",
+      "category": "Euphoric_Outlook",
+      "headline": "AI agents begin replacing knowledge workers, productivity data confirms step change",
+      "body": "The first reliable economic data showing AI agents replacing significant numbers of knowledge workers was published this week, confirming what technology enthusiasts have predicted for years. Companies deploying advanced AI in legal research, financial analysis and software development reported productivity gains of 30 to 70 percent, driving renewed investment in AI platforms and the semiconductor hardware that powers them."
+    },
+    {
+      "id": "SEMI_030",
+      "date": "2026-01-05",
+      "category": "Euphoric_Outlook",
+      "headline": "NVIDIA Blackwell Ultra sells out through 2027 as every industry races to build AI",
+      "body": "NVIDIA announced Monday that orders for its next-generation Blackwell Ultra artificial intelligence processors have already sold out through the end of 2027, as companies across every industry race to acquire the computational capacity they believe will determine competitive winners and losers in the AI economy. The CEO said the company has never seen demand at this intensity in its 30-year history."
+    },
+    {
+      "id": "SEMI_031",
+      "date": "2023-08-18",
+      "category": "Volatility_Correction",
+      "headline": "NVIDIA drops 8 percent after historic earnings as investors take profits",
+      "body": "Shares of NVIDIA fell more than eight percent on Friday despite reporting earnings that far exceeded Wall Street estimates, as investors sold the news after a run that had seen the stock more than triple in eight months. The decline illustrated the extreme volatility that has accompanied the artificial intelligence investment boom."
+    },
+    {
+      "id": "SEMI_032",
+      "date": "2023-10-26",
+      "category": "Volatility_Correction",
+      "headline": "US tightens export controls on AI chips to China, semiconductor stocks fall sharply",
+      "body": "The Biden administration announced sweeping new restrictions on exports of advanced artificial intelligence chips to China on Wednesday, sending semiconductor stocks lower as investors calculated the impact on revenues. NVIDIA, which generates roughly a quarter of its revenue from China, saw its shares fall six percent before recovering."
+    },
+    {
+      "id": "SEMI_033",
+      "date": "2024-03-08",
+      "category": "Volatility_Correction",
+      "headline": "AI stocks drop 10 percent in two weeks as rotation into cyclicals accelerates",
+      "body": "Artificial intelligence and semiconductor stocks lost an average of ten percent of their value over two weeks in late February and early March, as institutional investors rotated into cyclical sectors that had been left behind in the technology-led rally. Analysts said the correction reflected profit-taking rather than any fundamental change in the outlook for AI spending."
+    },
+    {
+      "id": "SEMI_034",
+      "date": "2024-07-11",
+      "category": "Volatility_Correction",
+      "headline": "Nasdaq falls 3 percent as AI trade unwinds amid growth concerns",
+      "body": "Technology stocks sold off sharply Thursday after weaker-than-expected economic data raised fears that slower growth could delay corporate AI spending plans. The Nasdaq fell three percent, with semiconductor and AI software companies leading the decline, in what analysts described as the most significant single-day unwinding of the AI trade since the rally began."
+    },
+    {
+      "id": "SEMI_035",
+      "date": "2024-09-03",
+      "category": "Volatility_Correction",
+      "headline": "NVIDIA subpoena from antitrust authorities sends shares down 9 percent",
+      "body": "NVIDIA shares fell nine percent on Tuesday after reports that the company had received a subpoena from the Department of Justice as part of an antitrust investigation into its dominance of the artificial intelligence chip market. The news rattled investor confidence in the durability of NVIDIA's pricing power."
+    },
+    {
+      "id": "SEMI_036",
+      "date": "2025-01-27",
+      "category": "Volatility_Correction",
+      "headline": "DeepSeek triggers single-day wipeout of 600 billion dollars in NVIDIA market cap",
+      "body": "NVIDIA lost nearly 600 billion dollars in market capitalisation in a single trading session on Monday, the largest single-day loss of shareholder value in stock market history, after Chinese AI startup DeepSeek published a model that appeared to match leading American AI systems at dramatically lower computational cost, threatening the premise of insatiable AI chip demand."
+    },
+    {
+      "id": "SEMI_037",
+      "date": "2025-04-07",
+      "category": "Volatility_Correction",
+      "headline": "Trump tariffs on Taiwan trigger 15 percent drop in semiconductor stocks",
+      "body": "Semiconductor stocks suffered their worst week in four years after the Trump administration announced sweeping tariffs on imports from Taiwan, raising fears about supply chain disruption and cost increases across the AI hardware ecosystem. TSMC's American depositary receipts fell more than 20 percent before the administration indicated it would offer partial exemptions for semiconductor equipment."
+    },
+    {
+      "id": "SEMI_038",
+      "date": "2025-06-18",
+      "category": "Volatility_Correction",
+      "headline": "Intel announces massive restructuring as AI chip competition intensifies",
+      "body": "Intel announced plans to cut its global workforce by 15 percent and close several manufacturing facilities on Wednesday, marking the most significant restructuring in the company's history. The moves reflect the challenge of competing with NVIDIA in artificial intelligence chips and the failure of Intel's foundry strategy to attract major customers."
+    },
+    {
+      "id": "SEMI_039",
+      "date": "2025-10-14",
+      "category": "Volatility_Correction",
+      "headline": "AI revenue growth disappoints at major cloud providers, stocks retreat",
+      "body": "Shares of major cloud computing providers fell sharply this week after several reported that revenue from artificial intelligence services was growing more slowly than investors had expected, triggering fears that the AI monetisation cycle is taking longer to develop than the billions of dollars in infrastructure investment assumed. Analysts reduced price targets across the semiconductor and cloud sectors."
+    },
+    {
+      "id": "SEMI_040",
+      "date": "2026-02-03",
+      "category": "Volatility_Correction",
+      "headline": "AI bubble fears resurface as Nasdaq drops 8 percent in three sessions",
+      "body": "The Nasdaq Composite fell eight percent over three trading sessions this week amid growing concern that artificial intelligence valuations have become detached from realistic revenue projections. Analysts began drawing explicit parallels to the dot-com bust of 2000, arguing that the gap between AI infrastructure investment and actual enterprise AI revenue is unsustainable."
+    },
+    {
+      "id": "SEMI_041",
+      "date": "2023-05-03",
+      "category": "Policy_Macro",
+      "headline": "Federal Reserve raises rates to 5.25 percent but signals possible pause",
+      "body": "The Federal Reserve raised its benchmark interest rate to 5.25 percent on Wednesday but signalled that policymakers were considering a pause in their tightening campaign, given evidence that inflation was declining. Technology and growth stocks rallied on the news, with investors concluding that the era of aggressive rate increases that had weighed on AI company valuations was drawing to a close."
+    },
+    {
+      "id": "SEMI_042",
+      "date": "2023-07-26",
+      "category": "Policy_Macro",
+      "headline": "Biden administration announces 52 billion dollar CHIPS Act funding to boost domestic semiconductor production",
+      "body": "The Biden administration announced the allocation of 52 billion dollars in federal funding under the CHIPS and Science Act to encourage the construction of semiconductor manufacturing facilities in the United States. The investment is intended to reduce American dependence on Asian chip production and ensure domestic supply of advanced semiconductors for both commercial and national security applications."
+    },
+    {
+      "id": "SEMI_043",
+      "date": "2023-12-14",
+      "category": "Policy_Macro",
+      "headline": "EU AI Act passes final vote, setting global precedent for regulating artificial intelligence",
+      "body": "The European Union parliament approved the landmark Artificial Intelligence Act on Wednesday, creating the world's first comprehensive legal framework governing the development and deployment of AI systems. Technology companies expressed concern that compliance costs and restrictions on high-risk AI applications could slow innovation, while regulators said the rules protect citizens from potential harms."
+    },
+    {
+      "id": "SEMI_044",
+      "date": "2024-03-20",
+      "category": "Policy_Macro",
+      "headline": "Federal Reserve pivots toward rate cuts, boosting growth stocks and AI sector",
+      "body": "Federal Reserve chairman Jerome Powell told a press conference Wednesday that policymakers were prepared to begin cutting interest rates later in the year, an announcement that sent technology and artificial intelligence stocks sharply higher. Lower interest rates reduce the discount rate applied to future earnings, mechanically increasing the present value of high-growth companies."
+    },
+    {
+      "id": "SEMI_045",
+      "date": "2024-06-04",
+      "category": "Policy_Macro",
+      "headline": "G7 leaders agree to coordinate AI governance frameworks at summit",
+      "body": "Leaders of the Group of Seven industrialised nations agreed at their annual summit Tuesday to coordinate their approaches to governing artificial intelligence, establishing a joint working group to develop common standards for safety evaluation, transparency requirements and restrictions on military applications. The agreement was welcomed by technology companies as an alternative to fragmented national regulations."
+    },
+    {
+      "id": "SEMI_046",
+      "date": "2024-09-18",
+      "category": "Policy_Macro",
+      "headline": "Fed cuts rates for first time since 2020, AI stocks surge on growth optimism",
+      "body": "The Federal Reserve cut its benchmark interest rate by half a percentage point on Wednesday, the first rate reduction since the pandemic-era emergency easing of 2020. Technology and artificial intelligence stocks surged on the announcement, with investors concluding that cheaper financing conditions would accelerate corporate AI investment and improve the economics of cash-burning AI startups."
+    },
+    {
+      "id": "SEMI_047",
+      "date": "2025-01-20",
+      "category": "Policy_Macro",
+      "headline": "Trump executive order revokes Biden AI safety rules, pledges to make America AI dominant",
+      "body": "President Donald Trump signed an executive order on his first day in office revoking the Biden administration's artificial intelligence safety guidelines and directing federal agencies to prioritise AI development over AI risk mitigation. The order directed the government to identify and remove regulatory obstacles that, in the administration's view, were slowing American AI competitiveness relative to China."
+    },
+    {
+      "id": "SEMI_048",
+      "date": "2025-03-20",
+      "category": "Policy_Macro",
+      "headline": "Japan pledges 67 billion dollars to build domestic AI and semiconductor industry",
+      "body": "The Japanese government announced a 67 billion dollar national programme to develop domestic artificial intelligence capabilities and semiconductor manufacturing, positioning the country to reduce dependence on American and Taiwanese technology. The investment will support a new national AI research institute and subsidise construction of advanced chip factories in partnership with TSMC and Samsung."
+    },
+    {
+      "id": "SEMI_049",
+      "date": "2025-08-11",
+      "category": "Policy_Macro",
+      "headline": "China retaliates against US chip restrictions with rare earth export controls",
+      "body": "China announced restrictions on exports of rare earth minerals and processing chemicals essential for semiconductor manufacturing on Monday, escalating the technology trade war with the United States. The move raised concerns about supply chain vulnerability across the global chip industry and pushed semiconductor stocks lower before a partial recovery."
+    },
+    {
+      "id": "SEMI_050",
+      "date": "2026-03-04",
+      "category": "Policy_Macro",
+      "headline": "Federal Reserve pauses rate cuts as AI-driven inflation in services sector persists",
+      "body": "The Federal Reserve signalled on Wednesday that it was pausing its cycle of interest rate reductions because services sector inflation, partly driven by artificial intelligence-related demand for energy and skilled labour, remains above its two percent target. The pause disappointed investors who had anticipated further rate reductions and sent technology stocks modestly lower."
+    }
+  ]
+}
